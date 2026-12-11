@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="PraRoz Appetizer Recipes — Heirloom bruschetta, crispy saffron arancini, whipped ricotta dip, lemon calamari, halloumi skewers, and garlic knots.">
+    <title>Appetizer Recipes | PraRoz</title>
+    <link rel="icon" type="image/png" href="images/logo2.png">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-dark site-navbar" aria-label="Primary Navigation">
+            <div class="container-xl px-3 px-lg-4">
+                <a class="brand-wrap" href="index.html">
+                    <div class="brand-icon-box"><img src="images/logo2.png" alt="PraRoz Logo"></div>
+                    <div class="brand-wordmark">
+                        <span class="brand-title">Pra<span>Roz</span></span>
+                        <span class="brand-sub">Home Recipes</span>
+                    </div>
+                </a>
+
+                <div class="d-flex align-items-center gap-2 ms-auto d-lg-none">
+                    <button type="button" class="nav-icon-btn" data-bs-toggle="modal" data-bs-target="#globalSearchModal" aria-label="Search recipes"><i class="bi bi-search"></i></button>
+                    <button type="button" class="nav-icon-btn" data-bs-toggle="modal" data-bs-target="#savedBoxModal" aria-label="Saved recipes"><i class="bi bi-heart"></i><span class="saved-badge-count d-none">0</span></button>
+                    <button class="navbar-toggler-custom" type="button" data-bs-toggle="offcanvas" data-bs-target="#mobileOffcanvasNav" aria-controls="mobileOffcanvasNav" aria-expanded="false" aria-label="Open navigation menu"><span>Menu</span><i class="bi bi-list fs-5"></i></button>
+                </div>
+
+                <div class="offcanvas-lg offcanvas-end pra-offcanvas ms-lg-auto" tabindex="-1" id="mobileOffcanvasNav" aria-labelledby="mobileOffcanvasLabel">
+                    <div class="offcanvas-header">
+                        <div class="d-flex align-items-center gap-2">
+                            <div class="brand-icon-box" style="width:36px;height:36px;"><img src="images/logo2.png" alt="PraRoz"></div>
+                            <div>
+                                <h5 class="offcanvas-title font-display fw-bold text-white mb-0" id="mobileOffcanvasLabel">Pra<span class="text-saffron">Roz</span> Menu</h5>
+                                <small class="text-white-50">Browse All Pages</small>
+                            </div>
+                        </div>
+                        <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas" data-bs-target="#mobileOffcanvasNav" aria-label="Close menu"></button>
+                    </div>
+                    <div class="offcanvas-body align-items-lg-center">
+                        <ul class="navbar-nav site-nav-list">
+                            <li class="nav-item"><a class="nav-link" href="index.html"><span>Home</span><i class="bi bi-chevron-right d-lg-none small opacity-50"></i></a></li>
+                            <li class="nav-item"><a class="nav-link" href="about.html"><span>About</span><i class="bi bi-chevron-right d-lg-none small opacity-50"></i></a></li>
+                            <li class="nav-item"><a class="nav-link" href="dessert.html"><span>Dessert</span><i class="bi bi-chevron-right d-lg-none small opacity-50"></i></a></li>
+                            <li class="nav-item"><a class="nav-link active" aria-current="page" href="appetizer.html"><span>Appetizer</span><i class="bi bi-chevron-right d-lg-none small opacity-50"></i></a></li>
+                            <li class="nav-item"><a class="nav-link" href="pasta.html"><span>Pasta</span><i class="bi bi-chevron-right d-lg-none small opacity-50"></i></a></li>
+                            <li class="nav-item"><a class="nav-link" href="salad.html"><span>Salad</span><i class="bi bi-chevron-right d-lg-none small opacity-50"></i></a></li>
+                            <li class="nav-item"><a class="nav-link" href="burger.html"><span>Burger</span><i class="bi bi-chevron-right d-lg-none small opacity-50"></i></a></li>
+                            <li class="nav-item"><a class="nav-link" href="pizza.html"><span>Pizza</span><i class="bi bi-chevron-right d-lg-none small opacity-50"></i></a></li>
+                            <li class="nav-item"><a class="nav-link" href="more-recipes.html"><span>More Recipes</span><i class="bi bi-chevron-right d-lg-none small opacity-50"></i></a></li>
+                            <li class="nav-item"><a class="nav-link" href="contact.html"><span>Contact Us</span><i class="bi bi-chevron-right d-lg-none small opacity-50"></i></a></li>
+                        </ul>
+
+                        <div class="d-none d-lg-flex align-items-center gap-2 ms-lg-2">
+                            <button type="button" class="nav-icon-btn" data-bs-toggle="modal" data-bs-target="#globalSearchModal" aria-label="Search recipes"><i class="bi bi-search"></i></button>
+                            <button type="button" class="nav-icon-btn" data-bs-toggle="modal" data-bs-target="#savedBoxModal" aria-label="Saved recipes"><i class="bi bi-heart"></i><span class="saved-badge-count d-none">0</span></button>
+                        </div>
+
+                        <div class="d-lg-none mt-4 pt-3 border-top border-secondary border-opacity-25">
+                            <div class="d-grid gap-2">
+                                <button type="button" class="btn btn-saffron btn-sm" data-bs-toggle="modal" data-bs-target="#videoMasterclassModal"><i class="bi bi-play-circle-fill me-1"></i>Watch Video Lessons</button>
+                                <button type="button" class="btn btn-outline-light btn-sm rounded-pill" data-bs-toggle="modal" data-bs-target="#basicSkillsModal"><i class="bi bi-award me-1"></i>Basic Cooking Skills</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-banner">
+            <div class="page-banner-bg">
+                <img src="images/cat-appetizer.jpg" alt="PraRoz Appetizers & Starters" class="page-banner-img">
+            </div>
+            <div class="page-banner-overlay"></div>
+            <div class="container-xl px-3 px-lg-4 page-banner-content" data-aos="fade-up">
+                <nav aria-label="breadcrumb" class="breadcrumb-praroz mb-2">
+                    <ol class="breadcrumb small mb-0">
+                        <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+                        <li class="breadcrumb-item active text-white-50" aria-current="page">Appetizer</li>
+                    </ol>
+                </nav>
+                <span class="section-eyebrow"><i class="bi bi-stars"></i> First Bite Crowd Pleasers</span>
+                <h1 class="display-4 fw-bold text-white mb-2">Vibrant Appetizers &amp; Starters</h1>
+                <p class="lead text-white-50 max-w-2xl mb-0">Crisp bruschetta, golden saffron arancini, creamy whipped ricotta, and shareable bites built to kick off any gathering.</p>
+            </div>
+        </section>
+
+        <section class="section-pad bg-cream">
+            <div class="container-xl px-3 px-lg-4">
+                <div class="filter-bar mb-4" data-aos="fade-up">
+                    <div class="row align-items-center g-3">
+                        <div class="col-lg-7">
+                            <div class="d-flex flex-wrap gap-2">
+                                <button type="button" class="filter-pill-btn active" data-filter-btn="all">All Starters</button>
+                                <button type="button" class="filter-pill-btn" data-filter-btn="crispy">Crispy</button>
+                                <button type="button" class="filter-pill-btn" data-filter-btn="dips">Dips &amp; Spreads</button>
+                                <button type="button" class="filter-pill-btn" data-filter-btn="vegetarian">Vegetarian</button>
+                                <button type="button" class="filter-pill-btn" data-filter-btn="party">Party Ready</button>
+                                <button type="button" class="filter-pill-btn" data-filter-btn="saved"><i class="bi bi-heart-fill text-danger me-1"></i>Saved</button>
+                            </div>
+                        </div>
+                        <div class="col-lg-5">
+                            <div class="d-flex align-items-center gap-3">
+                                <div class="input-group">
+                                    <span class="input-group-text bg-cream border-end-0"><i class="bi bi-search text-muted"></i></span>
+                                    <input type="search" id="recipeSearchInput" class="form-control bg-cream border-start-0" placeholder="Search appetizers...">
+                                </div>
+                                <span id="recipeCountStatus" class="small fw-semibold text-muted text-nowrap d-none d-sm-inline"></span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="row g-4" data-recipe-grid="appetizer"></div>
+            </div>
+        </section>
+
+        <section class="section-pad bg-cream-alt">
+            <div class="container-xl px-3 px-lg-4">
+                <div class="p-4 p-md-5 rounded-4 bg-white border shadow-sm" data-aos="fade-up">
+                    <div class="row align-items-center g-4">
+                        <div class="col-lg-4">
+                            <span class="section-eyebrow"><i class="bi bi-layout-wtf"></i> Hosting Blueprint</span>
+                            <h3 class="font-display fw-bold mb-2">Build an Unforgettable Grazing Table</h3>
+                            <p class="small text-muted mb-0">Pair one hot crispy bite, one cool creamy spread, and one fresh herb starter for effortless balance.</p>
+                        </div>
+                        <div class="col-lg-8">
+                            <div class="row g-3">
+                                <div class="col-sm-4">
+                                    <div class="p-3 rounded-3 bg-cream h-100">
+                                        <span class="badge bg-dark text-warning mb-2">1. Hot &amp; Crisp</span>
+                                        <p class="small text-muted mb-0">Crispy Saffron Arancini or Garlic Knots served fresh out of the skillet.</p>
+                                    </div>
+                                </div>
+                                <div class="col-sm-4">
+                                    <div class="p-3 rounded-3 bg-cream h-100">
+                                        <span class="badge bg-dark text-warning mb-2">2. Creamy Spread</span>
+                                        <p class="small text-muted mb-0">Whipped Lemon Ricotta drizzled with hot honey &amp; grilled bread.</p>
+                                    </div>
+                                </div>
+                                <div class="col-sm-4">
+                                    <div class="p-3 rounded-3 bg-cream h-100">
+                                        <span class="badge bg-dark text-warning mb-2">3. Bright &amp; Fresh</span>
+                                        <p class="small text-muted mb-0">Heirloom Bruschetta &amp; Halloumi skewers with ruby pomegranate.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container-xl px-3 px-lg-4">
+            <div class="row g-4 g-lg-5">
+                <div class="col-lg-4">
+                    <a class="brand-wrap mb-3" href="index.html">
+                        <div class="brand-icon-box"><img src="images/logo2.png" alt="PraRoz Logo"></div>
+                        <div class="brand-wordmark">
+                            <span class="brand-title">Pra<span>Roz</span></span>
+                            <span class="brand-sub">Home Recipes</span>
+                        </div>
+                    </a>
+                    <p class="small text-white-50 mb-3">Artisan home cooking made joyful and approachable. Explore tested recipes across every course, guided video techniques, and smart kitchen helpers.</p>
+                    <div class="d-flex gap-2">
+                        <a href="tel:+919998003879" class="footer-social-link" data-call-log data-call-source="Footer Icon" aria-label="Call +91 99980 03879"><i class="bi bi-telephone-fill"></i></a>
+                        <a href="https://wa.me/919998003879?text=Hello%20PraRoz%20Kitchen!%20I%20would%20like%20to%20connect." target="_blank" rel="noopener noreferrer" class="footer-social-link" data-wa-share data-wa-source="Footer Icon" aria-label="WhatsApp 919998003879"><i class="bi bi-whatsapp"></i></a>
+                        <a href="more-recipes.html" class="footer-social-link" aria-label="Browse all recipes"><i class="bi bi-book"></i></a>
+                        <button type="button" class="footer-social-link border-0" data-bs-toggle="modal" data-bs-target="#videoMasterclassModal" aria-label="Video lessons"><i class="bi bi-play-fill"></i></button>
+                    </div>
+                </div>
+                <div class="col-6 col-md-4 col-lg-2">
+                    <h5 class="footer-heading">Navigation</h5>
+                    <ul class="footer-links">
+                        <li><a href="index.html"><i class="bi bi-chevron-right small"></i>Home</a></li>
+                        <li><a href="about.html"><i class="bi bi-chevron-right small"></i>About</a></li>
+                        <li><a href="more-recipes.html"><i class="bi bi-chevron-right small"></i>More Recipes</a></li>
+                        <li><a href="contact.html"><i class="bi bi-chevron-right small"></i>Contact Us</a></li>
+                    </ul>
+                </div>
+                <div class="col-6 col-md-4 col-lg-3">
+                    <h5 class="footer-heading">Recipe Courses</h5>
+                    <div class="row">
+                        <div class="col-6">
+                            <ul class="footer-links">
+                                <li><a href="dessert.html"><i class="bi bi-chevron-right small"></i>Dessert</a></li>
+                                <li><a class="active" href="appetizer.html"><i class="bi bi-chevron-right small"></i>Appetizer</a></li>
+                                <li><a href="pasta.html"><i class="bi bi-chevron-right small"></i>Pasta</a></li>
+                            </ul>
+                        </div>
+                        <div class="col-6">
+                            <ul class="footer-links">
+                                <li><a href="salad.html"><i class="bi bi-chevron-right small"></i>Salad</a></li>
+                                <li><a href="burger.html"><i class="bi bi-chevron-right small"></i>Burger</a></li>
+                                <li><a href="pizza.html"><i class="bi bi-chevron-right small"></i>Pizza</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4 col-lg-3">
+                    <h5 class="footer-heading">Kitchen Support</h5>
+                    <ul class="footer-links">
+                        <li><a href="tel:+919998003879" data-call-log data-call-source="Footer Link"><i class="bi bi-telephone-fill text-saffron"></i>Call: +91 99980 03879</a></li>
+                        <li><a href="https://wa.me/919998003879?text=Hello%20PraRoz%20Kitchen!%20Sharing%20a%20message%20from%20PraRoz." target="_blank" rel="noopener noreferrer" data-wa-share data-wa-source="Footer Link"><i class="bi bi-whatsapp text-success"></i>WhatsApp Share</a></li>
+                        <li><a href="contact.html#call-log-section"><i class="bi bi-journal-text text-saffron"></i>View Call Log</a></li>
+                        <li><a href="javascript:void(0)" data-bs-toggle="modal" data-bs-target="#helpModal"><i class="bi bi-life-preserver text-saffron"></i>Need Help &amp; Converter</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-connect-strip">
+                <div class="d-flex align-items-center gap-3">
+                    <span class="badge bg-warning text-dark rounded-pill px-3 py-2 fw-bold"><i class="bi bi-broadcast me-1"></i>Direct Connect</span>
+                    <span class="small text-white">Call our recipe hotline or share a dish directly on WhatsApp.</span>
+                </div>
+                <div class="d-flex flex-wrap gap-2">
+                    <a href="tel:+919998003879" class="footer-action-pill pill-call" data-call-log data-call-source="Footer Bar">
+                        <i class="bi bi-telephone-fill"></i>Call +91 99980 03879
+                    </a>
+                    <a href="https://wa.me/919998003879?text=Hello%20PraRoz%20Kitchen!%20I%20would%20like%20to%20share%20a%20recipe%20inquiry%20from%20your%20website." target="_blank" rel="noopener noreferrer" class="footer-action-pill pill-whatsapp" data-wa-share data-wa-source="Footer Bar">
+                        <i class="bi bi-whatsapp"></i>WhatsApp Share (919998003879)
+                    </a>
+                </div>
+            </div>
+            <div class="footer-bottom d-flex flex-column flex-md-row align-items-center justify-content-between gap-2 text-center text-md-start">
+                <div>&copy; 2026 PraRoz Culinary Studio. All rights reserved.</div>
+                <div>Built responsive with Bootstrap 5.2.3 &amp; AOS Animations.</div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+    <script src="js/recipes-data.js"></script>
+    <script src="js/main.js"></script>
+</body>
+
+</html>
